@@ -6,11 +6,11 @@ claude,codex,google 验证码：在线接收短信验证码，不用暴露自己
 
 ## 分享链接
 
-👉 [https://www.1001sms.com/?ref=7DZ69](https://www.1001sms.com/?ref=7DZ69)
+👉 [https://www.1001sms.com/?ref=EA5RW](https://www.1001sms.com/?ref=EA5RW)
 
 ## 分享码
 
-`7DZ69`
+`EA5RW`
 
 通过上面链接注册，或在站内填写分享码即可。
 
@@ -45,5 +45,5 @@ claude,codex,google 验证码：在线接收短信验证码，不用暴露自己
 
 ---
 
-**现在就去试试：** [https://www.1001sms.com/?ref=7DZ69](https://www.1001sms.com/?ref=7DZ69)  
-**分享码：** `7DZ69`
+**现在就去试试：** [https://www.1001sms.com/?ref=EA5RW](https://www.1001sms.com/?ref=EA5RW)  
+**分享码：** `EA5RW`
